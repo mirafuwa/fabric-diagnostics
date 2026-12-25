@@ -72,10 +72,10 @@ cargo fmt -- --check
 
 提交 Cargo.lock 以记录本库验证时的依赖。本任务采用独立的仓库内 `.cargo-home` 与 `target`，两者均被忽略；常规使用不要求更改用户的 Cargo 配置。
 
-两端接入时固定同一 git rev，规则或协议更新后明确升级依赖，不能跟随浮动分支。本任务仅创建本地提交，没有远端。远端建立后使用实际地址和提交值，例如：
+两端接入时固定同一 git rev，规则或协议更新后明确升级依赖，不能跟随浮动分支，例如：
 
 ```toml
-fabric-diagnostics = { git = "<repository-url>", rev = "<full-commit>" }
+fabric-diagnostics = { git = "https://github.com/mirafuwa/fabric-diagnostics.git", rev = "<full-commit>" }
 ```
 
 Cargo 支持用 rev 固定 Git 依赖；具体消费端地址由建立远端时确定。[Cargo 依赖文档](https://doc.rust-lang.org/cargo/reference/specifying-dependencies.html)

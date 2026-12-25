@@ -4,7 +4,7 @@
 
 ## 交付结果
 
-已在独立目录 `F:/Dev/Turing-Mirror/fabric-diagnostics` 实现 Cargo 库，版本为 0.1.0，输出 schema 为 1。交付范围是共享诊断库、测试、语言资源与接入文档。没有修改 GPT-SoVITS Fabric、RVC Fabric 或 TRM-UI，没有启动应用、注入故障或操作正式版进程。
+已在独立目录 `F:/Dev/Mirafuwa/fabric-diagnostics` 实现 Cargo 库，版本为 0.1.0，输出 schema 为 1。交付范围是共享诊断库、测试、语言资源与接入文档。没有修改 GPT-SoVITS Fabric、RVC Fabric 或 Mirafuwa-UI，没有启动应用、注入故障或操作正式版进程。
 
 公共 API 提供 `Evidence`、全部字段可选的 `Context`、16 个 `Feature`、`diagnose` 及固定 v1 输出。调用方传入 error_id、job_id、attempt、log_ref；输出保留原始 source_code、原始错误文本及 truncated，不把脚本名、退出码或路径拼入主文案。Feature 使用 lowercase 序列化，例如 realtimevoicechange。
 

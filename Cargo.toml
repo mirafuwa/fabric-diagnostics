@@ -2,6 +2,9 @@
 name = "fabric-diagnostics"
 version = "0.1.0"
 edition = "2021"
+authors = ["Mirafuwa"]
+license = "MIT"
+repository = "https://github.com/mirafuwa/fabric-diagnostics"
 description = "Shared evidence-based failure diagnostics for Fabric desktop applications"
 publish = false
 
