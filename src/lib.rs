@@ -6,6 +6,16 @@ mod evidence;
 pub mod locales;
 mod recipes;
 pub mod rules;
+pub mod scrub;
+pub mod summary;
+
+pub use scrub::{
+    scrub_text, scrub_text_env, ScrubContext, REDACTED_HOST, REDACTED_SECRET, REDACTED_USER_DIR,
+};
+pub use summary::{
+    error_fingerprint, DiagnosticSummary, FindingSummary, GpuSummary, MAX_EXCERPT_CHARS,
+    MAX_SUMMARY_JSON_BYTES, SUMMARY_SCHEMA_VERSION,
+};
 
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
